@@ -13,14 +13,12 @@ Trabalho com desenvolvimento de sites, sistemas web, dashboards e automações, 
 |---|---|---|
 | [Amplifica Marketing](https://github.com/WerikoEntusiasta/amplifica-marketing) | Site institucional e blog da Amplifica Marketing | React, TypeScript, Vite, Express, SQLite |
 | [Blackout](https://github.com/WerikoEntusiasta/meu-navegador-versoes) | Navegador para Windows com foco em privacidade | C#, WebView2 |
-| [DPhoto](https://github.com/WerikoEntusiasta/DPhoto) | Plataforma de venda de fotos para fotógrafos de eventos | React, TypeScript, Express, Stripe |
-| [AgroPasi](https://github.com/WerikoEntusiasta/agropasi-site) | Site institucional de implementos agrícolas | React, TypeScript, Vite, Express, SQLite |
 
 ## 🛠️ Tecnologias
 
 **Front-end:** React, TypeScript, Vite, Tailwind CSS
 **Back-end:** Node.js, Express, SQLite, Python
-**IA e integrações:** API do Gemini, WhatsApp (WAHA), Stripe
+**IA e integrações:** API do Gemini, WhatsApp (WAHA)
 **Infra:** Docker, Docker Compose, Windows (PowerShell)
 
 ## 🔒 Boas práticas que sigo
